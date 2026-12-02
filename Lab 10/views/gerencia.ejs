@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Gerência de Carros</title>
+        <link rel="stylesheet" href="/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <nav>
+                <a href="/projetos.html">Projetos</a>
+                <a href="/carros">Ver Carros Disponíveis</a>
+            </nav>
+            <h1>Gerência de Carros</h1>
+
+            <h3>Cadastrar Novo Carro</h3>
+            <form action="/carros/cadastrar" method="POST">
+                <p>Marca <input type="text" name="Marca"></p>
+                <p>Modelo <input type="text" name="Modelo"></p>
+                <p>Ano <input type="number" name="Ano"></p>
+                <p>Quantidade disponivél<input type="number" name="Qtde_disponivel"  min="1" required></p>
+                <button type="submit">Salvar Carro</button>
+            </form>
+
+            <h3>Lista de Carros Cadastrados</h3>
+            <table>
+                <tr>
+                    <th>Marca</th>
+                    <th>Modelo</th>
+                    <th>Ano</th>
+                    <th>Qtde</th>
+                    <th>Ações</th>
+                </tr>
+                <% carros.forEach(carro => { %>
+                    <tr>
+                        <td><%= carro.Marca %></td>
+                        <td><%= carro.Modelo %></td>
+                        <td><%= carro.Ano %></td>
+                        <td><%= carro.Qtde_disponivel %></td>
+                        <td>
+                            <a href="/carros/editar/<%= carro._id %>">Atualizar</a>
+                            <form action="/carros/remover/<%= carro._id %>" method="POST" style="display:inline; margin:0;">
+                                <button type="submit" style="width: auto;">Remover</button>
+                            </form>
+                        </td>
+                    </tr>
+                <% }) %>
+            </table>
+        </div>
+    </body>
+</html>

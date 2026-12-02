@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Login</title>
+        <link rel="stylesheet" href="/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <nav>
+                <a href="/projetos.html">Projetos</a>
+                <a href="/cadastro">Cadastrar</a>
+                <a href="/carros">Carros</a>
+            </nav>
+            <h1>Login de Usuário</h1>
+            <% if (erro) { %>
+                <p class="esgotado"><%= erro %></p>
+            <% } %>
+            <form action="/login" method="POST">
+                <p>Login <input type="text" name="Login"></p>
+                <p>Senha <input type="password" name="Senha"></p>
+                <button type="submit">Entrar</button>
+            </form>
+        </div>
+    </body>
+</html>

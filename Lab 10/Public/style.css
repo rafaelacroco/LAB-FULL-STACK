@@ -1,0 +1,45 @@
+body {
+    background-color: #b4d9ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    background-color: #ffffff;
+    width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+nav {
+    margin-bottom: 15px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #114e8f;
+    font-weight: bold;
+}
+
+input, button {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+}
+
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.esgotado {
+    color: red;
+    font-weight: bold;
+}

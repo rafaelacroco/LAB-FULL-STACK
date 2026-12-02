@@ -1,0 +1,21 @@
+body {
+    background-color: #eeeeee;
+    text-align: center;
+}
+
+form {
+    display: inline-block;
+    text-align: left;
+}
+
+input {
+    display: block;
+    width: 250px;
+    margin-bottom: 15px;
+    padding: 5px;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+}

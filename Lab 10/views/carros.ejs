@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Carros Disponíveis</title>
+        <link rel="stylesheet" href="/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <nav>
+                <a href="/projetos.html">Projetos</a>
+                <a href="/login">Login</a>
+                <a href="/gerencia">Gerência</a>
+            </nav>
+            <h1>Carros Para venda</h1>
+            <table>
+                <tr>
+                    <th>Marca</th>
+                    <th>Modelo</th>
+                    <th>Ano</th>
+                    <th>Qtde Disponível</th>
+                    <th>Ação</th>
+                </tr>
+                <% carros.forEach(carro => { %>
+                    <tr>
+                        <td><%= carro.Marca %></td>
+                        <td><%= carro.Modelo %></td>
+                        <td><%= carro.Ano %></td>
+                        <td><%= carro.Qtde_disponivel %></td>
+                        <td>
+                            <% if (carro.Qtde_disponivel > 0) { %>
+                                <form action="/carros/vender/<%= carro._id %>" method="POST">
+                                    <button type="submit" style="width: auto;">Vender</button>
+                                </form>
+                            <% } else { %>
+                                <span class="esgotado">Esgotado</span>
+                            <% } %>
+                        </td>
+                    </tr>
+                <% }) %>
+            </table>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <a href="/cadastrar.html">
+        <button>Cria Post</button>
+    </a>
+
+    <% posts.forEach(post => { %>
+        <div class="post">
+            <h2><%= post.titulo %></h2>
+            <p><%= post.resumo %><br><%= post.conteudo %></p>
+        </div>
+    <% }) %>
+</body>
+</html>
